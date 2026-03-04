@@ -1,20 +1,24 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
 package practica1;
 
-/**
- *
- * @author egrazm
- */
 public class TestPersona {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+
+        Persona p = new Persona();
+
+        System.out.println(p); // imprime referencia (todavía no hay toString)
+        System.out.println(p.ci + " " + p.nombre);
+
+        p.ci = 1233445;
+        p.nombre = "Juji";
+
+        System.out.println(p.ci + " " + p.nombre);
+
+        Persona p2 = new Persona(33234, "Juana", (byte) 50);
+        System.out.println(p2);
+        
+        Persona p3 = new Persona(5218088, "Elias", (byte)25, 342342);
+
+        System.out.println(p3.toString());
     }
-    
 }
